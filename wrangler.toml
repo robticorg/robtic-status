@@ -1,0 +1,13 @@
+name = "robtic-status"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "robtic-status"
+database_id = "3601c4f2-6959-4d5b-8f36-172d1b1c7a31"
+
+routes = [{ pattern = "status.robtic.org", custom_domain = true }]
