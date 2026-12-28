@@ -1,6 +1,9 @@
 name = "robtic-status"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
+# A route, not a custom domain: that made a second certificate for robtic.org, and browsers behind NordVPN's Threat
+# Protection then got a 403 on every subdomain. It needs a proxied DNS record for status.robtic.org (AAAA 100::).
+routes = [{ pattern = "status.robtic.org/*", zone_name = "robtic.org" }]
 
 [triggers]
 crons = ["*/5 * * * *"]
@@ -9,5 +12,3 @@ crons = ["*/5 * * * *"]
 binding = "DB"
 database_name = "robtic-status"
 database_id = "3601c4f2-6959-4d5b-8f36-172d1b1c7a31"
-
-routes = [{ pattern = "status.robtic.org", custom_domain = true }]
