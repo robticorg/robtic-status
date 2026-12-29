@@ -36,6 +36,16 @@ export function renderPage(data) {
 <meta http-equiv="refresh" content="60">
 <title>RobTic Status</title>
 <meta name="description" content="Live status of Robtic's website, sign-in, Discord dashboard, bots and hosting.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Robtic">
+<meta property="og:title" content="RobTic Status">
+<meta property="og:description" content="Live status of Robtic's website, sign-in, Discord dashboard, bots and hosting.">
+<meta property="og:url" content="https://status.robtic.org/">
+<meta property="og:image" content="https://robtic.org/rl/robtic/og/card-status.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robtic Status: is Robtic up? See it live">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="https://robtic.org/favicon.ico">
 <style>
 :root { --bg:#f7f8fa; --card:#fff; --line:#e6e8ec; --text:#14161a; --muted:#677080; --ok:#1f9d55; --warn:#c98a04; --err:#d93636; --none:#d9dce1; --blue:#1793ff; color-scheme: light dark; }
